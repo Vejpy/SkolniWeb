@@ -1,0 +1,4 @@
+.section { max-width: var(--content-max); margin: 0 auto; padding: 3rem 1.25rem 0; scroll-margin-top: 4rem; }
+.head { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; flex-wrap: wrap; margin-bottom: 1.25rem; }
+.title { font-size: 1.6rem; }
+.note { font-family: var(--font-hand); font-size: 1.35rem; color: var(--green-600); }

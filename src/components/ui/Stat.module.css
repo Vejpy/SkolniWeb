@@ -1,0 +1,14 @@
+.stat {
+  display: grid;
+  gap: 0.15rem;
+  padding: 0.9rem 1rem;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  text-decoration: none;
+  color: inherit;
+}
+a.stat:hover { border-color: var(--green-500); color: inherit; }
+.value { font-family: var(--font-display); font-size: 1.9rem; font-weight: 700; line-height: 1; color: var(--green-800); }
+.label { font-size: 0.85rem; color: var(--muted); }
+.hint { font-family: var(--font-hand); font-size: 1.1rem; color: var(--green-600); line-height: 1; }

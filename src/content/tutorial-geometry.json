@@ -1,0 +1,307 @@
+{
+  "prihlaseni": {
+    "image": "/navod/prihlaseni.jpg",
+    "width": 1360,
+    "height": 850,
+    "boxes": {
+      "teacher-login": {
+        "x": 52.1,
+        "y": 35.37,
+        "w": 27.41,
+        "h": 24.48
+      },
+      "student-login": {
+        "x": 20.48,
+        "y": 35.37,
+        "w": 27.41,
+        "h": 17.42
+      }
+    }
+  },
+  "prehled": {
+    "image": "/navod/prehled.jpg",
+    "width": 1360,
+    "height": 850,
+    "boxes": {
+      "dash-stats": {
+        "x": 21.47,
+        "y": 19.4,
+        "w": 75.29,
+        "h": 12.31
+      },
+      "dash-board-mode": {
+        "x": 71.65,
+        "y": 9.94,
+        "w": 12.43,
+        "h": 4.45
+      },
+      "sidebar": {
+        "x": 0,
+        "y": 0,
+        "w": 18.24,
+        "h": 100
+      }
+    }
+  },
+  "hodiny": {
+    "image": "/navod/hodiny.jpg",
+    "width": 1360,
+    "height": 850,
+    "boxes": {
+      "lesson-form": {
+        "x": 22.84,
+        "y": 25.42,
+        "w": 72.56,
+        "h": 39.85
+      }
+    }
+  },
+  "hodina-detail": {
+    "image": "/navod/hodina-detail.jpg",
+    "width": 1360,
+    "height": 850,
+    "boxes": {
+      "lesson-feedback": {
+        "x": 21.47,
+        "y": 12.23,
+        "w": 75.29,
+        "h": 17.17
+      },
+      "material-form": {
+        "x": 61.22,
+        "y": 38.49,
+        "w": 34.18,
+        "h": 39.84
+      }
+    }
+  },
+  "dotazy": {
+    "image": "/navod/dotazy.jpg",
+    "width": 1360,
+    "height": 850,
+    "boxes": {
+      "open-questions": {
+        "x": 21.47,
+        "y": 21.26,
+        "w": 75.29,
+        "h": 78.74
+      },
+      "board-mode": {
+        "x": 82.29,
+        "y": 11.8,
+        "w": 14.48,
+        "h": 4.45
+      }
+    }
+  },
+  "tabule": {
+    "image": "/navod/tabule.jpg",
+    "width": 1360,
+    "height": 850,
+    "boxes": {
+      "board-text": {
+        "x": 18.5,
+        "y": 37.33,
+        "w": 63,
+        "h": 18.4
+      },
+      "board-done": {
+        "x": 41.94,
+        "y": 90.22,
+        "w": 9.82,
+        "h": 5.78
+      }
+    }
+  },
+  "bleskovky": {
+    "image": "/navod/bleskovky.jpg",
+    "width": 1360,
+    "height": 850,
+    "boxes": {
+      "quiz-list": {
+        "x": 21.54,
+        "y": 26.43,
+        "w": 75.15,
+        "h": 18.31
+      }
+    }
+  },
+  "bleskovka-vysledky": {
+    "image": "/navod/bleskovka-vysledky.jpg",
+    "width": 1360,
+    "height": 850,
+    "boxes": {
+      "quiz-stats": {
+        "x": 22.84,
+        "y": 25.46,
+        "w": 72.56,
+        "h": 27.11
+      },
+      "quiz-toggle": {
+        "x": 71.23,
+        "y": 9.94,
+        "w": 11.73,
+        "h": 4.45
+      }
+    }
+  },
+  "terminy": {
+    "image": "/navod/terminy.jpg",
+    "width": 1360,
+    "height": 850,
+    "boxes": {
+      "event-form": {
+        "x": 22.84,
+        "y": 22.13,
+        "w": 34.18,
+        "h": 49.87
+      },
+      "gcal-subscribe": {
+        "x": 59.85,
+        "y": 16.32,
+        "w": 36.91,
+        "h": 57.86
+      }
+    }
+  },
+  "materialy": {
+    "image": "/navod/materialy.jpg",
+    "width": 1360,
+    "height": 850,
+    "boxes": {
+      "material-form": {
+        "x": 22.84,
+        "y": 26.6,
+        "w": 72.56,
+        "h": 37.45
+      }
+    }
+  },
+  "zaci": {
+    "image": "/navod/zaci.jpg",
+    "width": 1360,
+    "height": 850,
+    "boxes": {
+      "student-table": {
+        "x": 21.54,
+        "y": 25.45,
+        "w": 50.61,
+        "h": 68.81
+      },
+      "student-form": {
+        "x": 75.06,
+        "y": 27.14,
+        "w": 20.34,
+        "h": 19.81
+      }
+    }
+  },
+  "procvic": {
+    "image": "/navod/procvic.jpg",
+    "width": 1360,
+    "height": 850,
+    "boxes": {
+      "practice-card": {
+        "x": 21.47,
+        "y": 19.4,
+        "w": 36.91,
+        "h": 38.3
+      },
+      "access-code": {
+        "x": 61.22,
+        "y": 25.21,
+        "w": 34.18,
+        "h": 5.83
+      }
+    }
+  },
+  "rodice": {
+    "image": "/navod/rodice.jpg",
+    "width": 1360,
+    "height": 850,
+    "boxes": {
+      "reminder-form": {
+        "x": 22.84,
+        "y": 28.13,
+        "w": 34.18,
+        "h": 29.84
+      },
+      "gmail-share": {
+        "x": 59.85,
+        "y": 22.32,
+        "w": 36.91,
+        "h": 37.83
+      }
+    }
+  },
+  "denik": {
+    "image": "/navod/denik.jpg",
+    "width": 1360,
+    "height": 850,
+    "boxes": {
+      "post-form": {
+        "x": 22.84,
+        "y": 19.3,
+        "w": 72.56,
+        "h": 52.03
+      }
+    }
+  },
+  "nastroje": {
+    "image": "/navod/nastroje.jpg",
+    "width": 1360,
+    "height": 850,
+    "boxes": {
+      "random-picker": {
+        "x": 22.84,
+        "y": 25.21,
+        "w": 34.18,
+        "h": 39.92
+      },
+      "class-timer": {
+        "x": 61.22,
+        "y": 25.21,
+        "w": 34.18,
+        "h": 31.69
+      }
+    }
+  },
+  "zak-prehled": {
+    "image": "/navod/zak-prehled.jpg",
+    "width": 1360,
+    "height": 850,
+    "boxes": {
+      "student-open-quiz": {
+        "x": 21.47,
+        "y": 19.4,
+        "w": 75.29,
+        "h": 12.44
+      },
+      "practice-list": {
+        "x": 22.84,
+        "y": 41.12,
+        "w": 34.18,
+        "h": 11.64
+      }
+    }
+  },
+  "zak-hodiny": {
+    "image": "/navod/zak-hodiny.jpg",
+    "width": 1360,
+    "height": 850,
+    "boxes": {
+      "ask-form": {
+        "x": 22.84,
+        "y": 19.77,
+        "w": 34.18,
+        "h": 30.31
+      },
+      "feedback-vote": {
+        "x": 22.84,
+        "y": 66.36,
+        "w": 24.69,
+        "h": 4.55
+      }
+    }
+  }
+}

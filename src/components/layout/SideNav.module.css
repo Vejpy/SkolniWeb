@@ -1,0 +1,40 @@
+.nav { display: grid; gap: 2px; }
+.item {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  padding: 0.55rem 0.75rem;
+  border-radius: 8px;
+  color: color-mix(in srgb, var(--paper) 78%, transparent);
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+.item svg { width: 1.1rem; height: 1.1rem; flex: none; opacity: 0.85; }
+.item:hover { background: rgba(255, 255, 255, 0.06); color: var(--paper); }
+.active { background: rgba(255, 255, 255, 0.1); color: #fff; }
+.active::after {
+  /* „Křídou" podtržené aktivní položky */
+  content: "";
+  position: absolute;
+  left: 2.55rem;
+  right: 1.2rem;
+  bottom: 5px;
+  height: 6px;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 6' preserveAspectRatio='none'%3E%3Cpath d='M1 4 C 30 1, 60 5, 119 2' stroke='%2393d3a9' stroke-width='2' fill='none' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat center / 100% 100%;
+  opacity: 0.9;
+}
+.count {
+  margin-left: auto;
+  min-width: 1.4rem;
+  padding: 0 0.4rem;
+  border-radius: 999px;
+  background: var(--sticky);
+  color: #3d3510;
+  font-size: 0.75rem;
+  font-weight: 800;
+  text-align: center;
+  line-height: 1.4rem;
+}
+.divider { height: 1px; background: rgba(255, 255, 255, 0.1); margin: 0.6rem 0.4rem; }

@@ -1,0 +1,20 @@
+.header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-bottom: 1.1rem;
+  margin-bottom: 1.5rem;
+  border-bottom: 1px dashed var(--line-strong);
+}
+.eyebrow {
+  font-family: var(--font-hand);
+  font-size: 1.35rem;
+  color: var(--green-600);
+  line-height: 1;
+  margin-bottom: 0.2rem;
+  display: block;
+}
+.description { color: var(--muted); margin-top: 0.35rem; max-width: 62ch; }
+.actions { display: flex; gap: 0.5rem; flex-wrap: wrap; }

@@ -1,0 +1,7 @@
+.form { display: grid; gap: 0.85rem; }
+.footer { display: flex; align-items: center; gap: 0.75rem; flex-wrap: wrap; }
+.message { font-size: 0.9rem; }
+.ok { color: var(--green-700); font-family: var(--font-hand); font-size: 1.25rem; line-height: 1.1; }
+.error { color: var(--red-600); }
+.inline { grid-template-columns: 1fr auto; align-items: end; }
+@media (max-width: 560px) { .inline { grid-template-columns: 1fr; } }

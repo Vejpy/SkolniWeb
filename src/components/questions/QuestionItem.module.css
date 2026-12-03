@@ -1,0 +1,26 @@
+.item {
+  display: grid;
+  gap: 0.6rem;
+  padding: 0.9rem 1.1rem;
+  border-bottom: 1px solid var(--line);
+}
+.item:last-child { border-bottom: 0; }
+.text { font-size: 1.02rem; }
+.meta { display: flex; gap: 0.5rem; align-items: center; flex-wrap: wrap; font-size: 0.82rem; color: var(--muted); }
+.answer {
+  border-left: 3px solid var(--green-500);
+  padding: 0.2rem 0 0.2rem 0.7rem;
+  font-family: var(--font-hand);
+  font-size: 1.25rem;
+  line-height: 1.2;
+  color: var(--green-800);
+}
+.form { display: flex; gap: 0.5rem; flex-wrap: wrap; }
+.input {
+  flex: 1 1 240px;
+  padding: 0.45rem 0.65rem;
+  border: 1px solid var(--line-strong);
+  border-radius: 8px;
+  background: #fff;
+}
+.actions { display: flex; gap: 0.3rem; flex-wrap: wrap; }

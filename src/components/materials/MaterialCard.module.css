@@ -1,0 +1,27 @@
+.card {
+  display: grid;
+  gap: 0.45rem;
+  padding: 0.95rem 1rem;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  min-width: 0;
+}
+.top { display: flex; gap: 0.7rem; align-items: flex-start; }
+.icon {
+  display: grid;
+  place-items: center;
+  width: 2.3rem;
+  height: 2.3rem;
+  border-radius: 8px;
+  flex: none;
+  background: var(--green-50);
+  color: var(--green-700);
+  border: 1px solid var(--green-200);
+}
+.icon svg { width: 1.15rem; height: 1.15rem; }
+.title { font-weight: 700; line-height: 1.3; overflow-wrap: anywhere; }
+.meta { display: flex; gap: 0.4rem; flex-wrap: wrap; align-items: center; font-size: 0.8rem; color: var(--muted); margin-top: 0.15rem; }
+.note { font-size: 0.88rem; color: var(--ink-2); }
+.actions { display: flex; gap: 0.3rem; align-items: center; flex-wrap: wrap; }
+.open { font-size: 0.88rem; font-weight: 600; display: inline-flex; gap: 0.3rem; align-items: center; margin-right: auto; }

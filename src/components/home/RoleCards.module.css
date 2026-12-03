@@ -1,0 +1,4 @@
+.grid { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); }
+.card { padding: 1.2rem 1.2rem 1.3rem; border: 1px solid var(--line); border-radius: var(--radius); background: var(--card); display: grid; gap: 0.5rem; align-content: start; }
+.who { font-family: var(--font-hand); font-size: 1.6rem; color: var(--green-700); line-height: 1; }
+.list { margin: 0; padding-left: 1.1rem; color: var(--ink-2); display: grid; gap: 0.25rem; font-size: 0.95rem; }

@@ -1,0 +1,7 @@
+.list { list-style: none; margin: 0; padding: 0; }
+.item { display: flex; gap: 1rem; align-items: center; justify-content: space-between; flex-wrap: wrap; padding: 0.8rem 1.1rem; border-bottom: 1px solid var(--line); }
+.item:last-child { border-bottom: 0; }
+.title { font-weight: 700; color: var(--ink); text-decoration: none; }
+.title:hover { color: var(--green-700); text-decoration: underline; }
+.meta { font-size: 0.83rem; color: var(--muted); display: flex; gap: 0.45rem; flex-wrap: wrap; align-items: center; margin-top: 0.15rem; }
+.avg { font-family: var(--font-display); font-weight: 700; font-size: 1.3rem; color: var(--green-800); }

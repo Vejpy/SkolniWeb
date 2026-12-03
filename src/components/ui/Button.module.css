@@ -1,0 +1,38 @@
+.btn {
+  --bg: var(--card);
+  --fg: var(--ink);
+  --bd: var(--line-strong);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  padding: 0.55rem 0.95rem;
+  border: 1px solid var(--bd);
+  border-radius: 8px;
+  background: var(--bg);
+  color: var(--fg);
+  font-weight: 600;
+  font-size: 0.95rem;
+  line-height: 1.2;
+  text-decoration: none;
+  cursor: pointer;
+  box-shadow: inset 0 -2px 0 rgba(0, 0, 0, 0.08);
+  transition: background 0.12s ease, transform 0.06s ease, border-color 0.12s ease;
+  white-space: nowrap;
+}
+.btn:hover { color: var(--fg); background: color-mix(in srgb, var(--bg) 92%, var(--ink)); }
+.btn:active { transform: translateY(1px); box-shadow: none; }
+.btn:disabled,
+.btn[aria-disabled="true"] { opacity: 0.55; cursor: not-allowed; transform: none; }
+.btn svg { width: 1.05em; height: 1.05em; flex: none; }
+
+.primary { --bg: var(--green-600); --fg: #fff; --bd: var(--green-700); }
+.primary:hover { --bg: var(--green-700); color: #fff; }
+.secondary { --bg: var(--card); }
+.ghost { --bg: transparent; --bd: transparent; box-shadow: none; color: var(--green-700); }
+.ghost:hover { --bg: var(--green-50); color: var(--green-900); }
+.danger { --bg: var(--card); --fg: var(--red-600); --bd: color-mix(in srgb, var(--red-600) 35%, var(--line)); }
+.danger:hover { --bg: var(--red-100); color: var(--red-600); }
+
+.sm { padding: 0.35rem 0.65rem; font-size: 0.85rem; border-radius: 7px; }
+.block { width: 100%; }

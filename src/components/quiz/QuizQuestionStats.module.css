@@ -1,0 +1,7 @@
+.list { display: grid; gap: 0.9rem; }
+.row { display: grid; gap: 0.3rem; }
+.prompt { font-weight: 600; }
+.bar { height: 10px; border-radius: 999px; background: var(--red-100); overflow: hidden; }
+.bar span { display: block; height: 100%; background: var(--green-500); }
+.meta { font-size: 0.82rem; color: var(--muted); }
+.weak .prompt::after { content: "  ← zopakovat"; font-family: var(--font-hand); font-size: 1.15rem; color: var(--red-600); font-weight: 400; }

@@ -1,0 +1,25 @@
+.card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-sm);
+  min-width: 0;
+}
+.header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.9rem 1.1rem 0;
+}
+.title {
+  font-size: 1.02rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+.title svg { width: 1.05rem; height: 1.05rem; color: var(--green-600); }
+.aside { font-size: 0.85rem; color: var(--muted); }
+.body { padding: 0.9rem 1.1rem 1.1rem; }
+.flush .body { padding: 0; }
+.tint { background: var(--green-50); border-color: var(--green-200); }

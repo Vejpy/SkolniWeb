@@ -1,0 +1,21 @@
+.group { display: flex; gap: 0.4rem; flex-wrap: wrap; width: fit-content; max-width: 100%; }
+.opt {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.45rem 0.75rem;
+  border-radius: 999px;
+  border: 1px solid var(--line-strong);
+  background: #fff;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 0.9rem;
+  transition: background 0.12s, border-color 0.12s;
+}
+.opt svg { width: 1.05rem; height: 1.05rem; }
+.opt:hover { border-color: var(--green-500); }
+.opt[aria-pressed="true"].l2 { background: var(--green-100); border-color: var(--green-600); color: var(--green-800); }
+.opt[aria-pressed="true"].l1 { background: var(--amber-100); border-color: var(--amber-600); color: #7a4f0f; }
+.opt[aria-pressed="true"].l0 { background: var(--red-100); border-color: var(--red-600); color: var(--red-600); }
+.note { font-size: 0.8rem; color: var(--muted); margin-top: 0.35rem; display: flex; gap: 0.3rem; align-items: center; }
+.note svg { width: 0.85rem; height: 0.85rem; }

@@ -1,0 +1,287 @@
+.player {
+  display: grid;
+  grid-template-columns: 250px minmax(0, 1fr);
+  gap: 2rem;
+  align-items: start;
+}
+
+/* ─── Osnova ─────────────────────────────────────────────── */
+
+.toc {
+  position: sticky;
+  top: 5rem;
+  display: grid;
+  gap: 1.1rem;
+  max-height: calc(100vh - 6rem);
+  overflow: auto;
+  padding-right: 0.25rem;
+}
+.chapterName {
+  font-family: var(--font-hand);
+  font-size: 1.3rem;
+  color: var(--green-700);
+  margin-bottom: 0.2rem;
+  padding-left: 0.4rem;
+}
+.steps {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 2px;
+}
+.stepBtn {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  width: 100%;
+  padding: 0.38rem 0.5rem;
+  border: 0;
+  border-radius: 8px;
+  background: none;
+  text-align: left;
+  font-size: 0.92rem;
+  color: var(--ink-2);
+  cursor: pointer;
+}
+.stepBtn:hover {
+  background: var(--paper-2);
+  color: var(--ink);
+}
+.num {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 1.55rem;
+  height: 1.55rem;
+  border-radius: 50%;
+  border: 1.5px solid var(--line-strong);
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--muted);
+  background: var(--card);
+}
+.seen .num {
+  border-color: var(--green-200);
+  background: var(--green-100);
+  color: var(--green-700);
+}
+.stepBtn[aria-current="step"] {
+  background: var(--green-100);
+  color: var(--green-950);
+  font-weight: 700;
+}
+.stepBtn[aria-current="step"] .num {
+  background: var(--green-600);
+  border-color: var(--green-600);
+  color: #fff;
+}
+
+/* ─── Snímek ─────────────────────────────────────────────── */
+
+.stage {
+  display: grid;
+  gap: 1.1rem;
+  min-width: 0;
+}
+.kicker {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+.title {
+  font-size: 1.65rem;
+  margin-top: 0.15rem;
+}
+
+.figure {
+  margin: 0;
+}
+.frame {
+  border: 1px solid var(--line-strong);
+  border-radius: 12px;
+  overflow: hidden;
+  background: var(--card);
+  box-shadow: 0 1px 0 rgba(28, 38, 32, 0.04), 0 18px 40px -26px rgba(28, 38, 32, 0.55);
+}
+.bar {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.45rem 0.75rem;
+  background: var(--paper-2);
+  border-bottom: 1px solid var(--line);
+  font-size: 0.8rem;
+  color: var(--muted);
+}
+.dots {
+  display: flex;
+  gap: 5px;
+}
+.dots i {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--line-strong);
+}
+.address {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.15rem 0.7rem;
+  border-radius: 999px;
+  background: var(--card);
+  border: 1px solid var(--line);
+  font-family: ui-monospace, "SF Mono", Menlo, monospace;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.address svg {
+  width: 0.8rem;
+  height: 0.8rem;
+  flex: none;
+}
+.viewer {
+  margin-left: auto;
+  font-family: var(--font-hand);
+  font-size: 1.1rem;
+  color: var(--green-700);
+  white-space: nowrap;
+}
+
+.canvas {
+  position: relative;
+  width: 100%;
+  background: var(--paper);
+}
+.shot {
+  object-fit: cover;
+  object-position: top left;
+  opacity: 0;
+  transition: opacity 0.2s ease;
+}
+.current {
+  opacity: 1;
+}
+.missing {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  color: var(--muted);
+}
+
+/* ─── Text a ovládání ────────────────────────────────────── */
+
+.text {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 1.5rem;
+  align-items: start;
+}
+.body {
+  display: grid;
+  gap: 0.6rem;
+  font-size: 1.07rem;
+  max-width: 62ch;
+}
+.open {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-weight: 600;
+  font-size: 0.92rem;
+  width: fit-content;
+}
+.open svg {
+  width: 0.9rem;
+  height: 0.9rem;
+}
+.tip {
+  width: 250px;
+  padding-top: 0.4rem;
+}
+
+.controls {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding-top: 1rem;
+  border-top: 1px dashed var(--line-strong);
+}
+.progress {
+  flex: 1;
+  height: 6px;
+  border-radius: 999px;
+  background: var(--paper-2);
+  overflow: hidden;
+}
+.progress span {
+  display: block;
+  height: 100%;
+  background: var(--green-500);
+  border-radius: inherit;
+  transition: width 0.25s ease;
+}
+.keys {
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+.keys kbd {
+  display: inline-block;
+  min-width: 1.5em;
+  padding: 0 0.3em;
+  border: 1px solid var(--line-strong);
+  border-bottom-width: 2px;
+  border-radius: 4px;
+  background: var(--card);
+  font: inherit;
+  text-align: center;
+}
+
+@media (max-width: 960px) {
+  .player {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.25rem;
+  }
+  .toc {
+    position: static;
+    max-height: none;
+    display: flex;
+    gap: 0.5rem;
+    overflow-x: auto;
+    padding-bottom: 0.4rem;
+  }
+  .chapter {
+    flex: none;
+  }
+  .chapterName {
+    display: none;
+  }
+  .steps {
+    display: flex;
+  }
+  .stepBtn {
+    white-space: nowrap;
+  }
+  .text {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .tip {
+    width: auto;
+    max-width: 340px;
+  }
+}
+
+@media (max-width: 560px) {
+  .viewer {
+    display: none;
+  }
+  .keys {
+    display: none;
+  }
+}

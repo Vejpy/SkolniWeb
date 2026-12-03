@@ -1,0 +1,10 @@
+.empty {
+  padding: 1.4rem 1rem;
+  text-align: center;
+  color: var(--muted);
+  border: 1px dashed var(--line-strong);
+  border-radius: var(--radius);
+  background: repeating-linear-gradient(-45deg, transparent 0 10px, rgba(0, 0, 0, 0.012) 10px 20px);
+}
+.title { font-family: var(--font-hand); font-size: 1.45rem; color: var(--ink-2); line-height: 1.1; }
+.text { font-size: 0.9rem; margin-top: 0.25rem; }
